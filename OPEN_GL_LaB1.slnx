@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OPEN_GL_LaB1/OPEN_GL_LaB1.vcxproj" />
+</Solution>
